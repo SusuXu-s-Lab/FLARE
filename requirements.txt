@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+faiss-cpu
+langchain
+langchain-openai
+torch
+tqdm
+openai
+json
+os
+csv
