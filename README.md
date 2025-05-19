@@ -1,6 +1,6 @@
 # FLARE: Facilitating LLM for Advanced Reasoning on Wildfire Evacuation Decision Prediction (Paper coming soon.)
 
-This is the repo for the BLIPPED project, which proposes **an LLM-based framework incorporating psycholxogical knowledge into the post-wildfire social survey to evaluate the evacuation decision of each individual.** 
+This is the repo for the FLARE project, which proposes **an LLM-based framework incorporating psychological knowledge into the post-wildfire social survey to evaluate the evacuation decision of each individual.** 
 
 
 ## News
