@@ -4,7 +4,7 @@ This is the repo for the FLARE project, which proposes **an LLM-based framework 
 
 
 ## News
-- [2025/01] We initialized the FLARE repo.
+- [2025/05] Our paper is accepted by 2025 ACL Main Conference!
 
 ## Contents
 - [Overview](#overview)
